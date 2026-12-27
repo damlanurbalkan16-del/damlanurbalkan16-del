@@ -16,4 +16,5 @@ Yazılım dünyasında yeni şeyler keşfetmeye, üretmeye ve öğrendiklerimi p
 
  ## 📫 İletişim
 
-* 💼 LinkedIn: [LinkedIn Profilim](https://www.linkedin.com/in/damlanur-balkan-26993a449/) 
+* 💼 LinkedIn: [LinkedIn Profilim](https://www.linkedin.com/in/damlanur-balkan-26993a449/)
+* 📄 CV: [Özgeçmişimi Görüntüle](https://damlanurbalkan16-del.github.io/)
