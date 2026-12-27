@@ -5,6 +5,7 @@ Yazılım dünyasında yeni şeyler keşfetmeye, üretmeye ve öğrendiklerimi p
 ## 🚀 Hakkımda
 
 * 🚀 Bursa Uludağ Üniversitesi Bilgisayar Mühendisliği öğrencisiyim.
+* 🐾 Veterinerlikte Yapay Zeka Takımı (VETAI) yazılım ekibinde yer alıyorum.
 * 💻 Yazılım geliştirme, siber güvenlik ve yapay zeka ile ilgileniyorum.
 * 🏎️ Otomotiv sektörünü ve bu alanda teknolojik gelişmeyi keşfetmeye yeni başlıyorum.
 * 🎯 Kendimi geliştirmeyi ve yeni projeler üretmeyi hedefliyorum.
