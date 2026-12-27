@@ -10,8 +10,9 @@ Yazılım dünyasında yeni şeyler keşfetmeye, üretmeye ve öğrendiklerimi p
 * 🎯 Kendimi geliştirmeyi ve yeni projeler üretmeyi hedefliyorum.
   
 ## 🛠️ Kullandığım Teknolojiler ve Araçlar
-- *Diller:* HTML,JavaScript
-- *Araçlar:* Git, VS Code
+
+- **Diller:** Python, HTML, JavaScript
+- **Araçlar:** Git, VS Code, Google Colab
 
  ## 📫 İletişim
 
